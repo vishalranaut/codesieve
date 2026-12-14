@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codesieve"
+version = "0.1.0"
+description = "Local-first AST-aware code search and structural indexing engine with incremental updates."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+codesieve = "codesieve.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

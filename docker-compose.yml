@@ -1,0 +1,4 @@
+services:
+  codesieve:
+    build: .
+    command: ["demo"]
