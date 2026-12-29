@@ -13,3 +13,7 @@ Put validate() in one function and the same text in a comment in another. Query 
 ## Identifier boundaries
 
 Index loadUser and load_user in separate modules. Search for user and check that both enter the candidate set.
+
+## Incremental replacement
+
+Rename a function in place and reindex. Check that the old name disappears and the new symbol appears once.
