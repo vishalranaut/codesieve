@@ -25,6 +25,8 @@ class SearchResult:
 
 def search_symbols(index: IncrementalCodeIndex, query: str, *, limit: int = 10) -> list[SearchResult]:
     """Search symbols supporting DSL filters: kind:<k>, min_complexity:<n>, calls:<fn>."""
+    if limit <= 0:
+        return []
     kind_filter: str | None = None
     min_complexity = 0
     calls_filter: str | None = None
