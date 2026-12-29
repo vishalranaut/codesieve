@@ -17,3 +17,7 @@ Index loadUser and load_user in separate modules. Search for user and check that
 ## Incremental replacement
 
 Rename a function in place and reindex. Check that the old name disappears and the new symbol appears once.
+
+## File removal
+
+Delete one of two indexed files in a temporary fixture. Reindex twice and confirm that only the surviving file contributes hits.
