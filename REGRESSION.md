@@ -9,3 +9,7 @@ Index a module containing a top-level save function and a class with a save meth
 ## Call extraction
 
 Put validate() in one function and the same text in a comment in another. Query calls:validate and expect just the caller.
+
+## Identifier boundaries
+
+Index loadUser and load_user in separate modules. Search for user and check that both enter the candidate set.
