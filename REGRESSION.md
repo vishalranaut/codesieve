@@ -1,0 +1,7 @@
+# codesieve regression checks
+
+See [README.md](./README.md) for project context. Use a local test environment and disposable data. These manual scenarios describe expected behavior. Record any mismatch with the revision and the smallest input that reproduces it.
+
+## Symbol kinds
+
+Index a module containing a top-level save function and a class with a save method. Query kind:method and check that only the method survives.
